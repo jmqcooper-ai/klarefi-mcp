@@ -12,6 +12,7 @@
   "icon": "./logo.svg",
   "keywords": ["mcp", "intake", "compliance", "case-review"],
   "privacyPolicyUrl": "https://www.klarefi.com/privacy",
+  "supportUrl": "https://github.com/jmqcooper-ai/klarefi-mcp/tree/main/claude-plugin#support",
   "userConfig": {
     "api_key": {
       "type": "string",
