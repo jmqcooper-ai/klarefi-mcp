@@ -22,11 +22,11 @@ Customer tools need a Klarefi API key, sent as `Authorization: Bearer <key>`.
 Create one in Klarefi under **Settings → Developers**. Start with a test key.
 
 The server's applicant tools work from a signed intake URL and need no key.
-In the Claude directory plugin the key is an optional setting. The other client
-packages here still ask for one: they send
-`Authorization: Bearer ${KLAREFI_API_KEY}`, and Codex and the Cursor plugin
-require the variable to be set. To use only applicant tools with those, add the
-server without the `Authorization` header, as the
+The Claude directory plugin and the Claude Desktop extension take an optional
+key in their own settings. The other client packages here still ask for one:
+they send `Authorization: Bearer ${KLAREFI_API_KEY}`, and Codex and the Cursor
+plugin require the variable to be set. To use only applicant tools with those,
+add the server without the `Authorization` header, as the
 [setup guide](https://www.klarefi.com/docs/api/connect-assistants) shows.
 
 ## Install
@@ -34,7 +34,7 @@ server without the `Authorization` header, as the
 | Assistant      | Package                                        | Guide                                                |
 | -------------- | ---------------------------------------------- | ---------------------------------------------------- |
 | Claude Code    | `.claude-plugin/` and `.mcp.json`              | [claude-code/README.md](claude-code/README.md)       |
-| Claude (directory) | `claude-plugin/`                           | [claude-plugin/README.md](claude-plugin/README.md)   |
+| Claude Code (directory) | `claude-plugin/`                      | [claude-plugin/README.md](claude-plugin/README.md)   |
 | Codex          | `.codex-plugin/`, `.agents/plugins/`, `codex/` | [codex/README.md](codex/README.md)                   |
 | Gemini CLI     | `gemini-extension.json`                        | [gemini-cli/README.md](gemini-cli/README.md)         |
 | Claude Desktop | `claude-desktop/klarefi.mcpb`                  | [claude-desktop/README.md](claude-desktop/README.md) |
@@ -64,7 +64,8 @@ The Claude directory plugin in `claude-plugin/` was installed in Claude Code
 2.1.332 from a local marketplace, with its address pointed at a local server
 that recorded each request. With a key set, every request carried it. With no
 key set, it still connected and sent an empty `Authorization: Bearer`, which
-the hosted server treats as no key.
+the hosted server treats as no key. It has not been tested in Claude Cowork or
+in Claude's web, desktop or mobile apps.
 
 The Claude Desktop extension was tested outside Claude Desktop. Its server was
 run over stdio with network calls intercepted. It listed 21 tools and
