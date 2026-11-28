@@ -9,12 +9,16 @@ This plugin connects Claude Code to the hosted Klarefi MCP server at
 
 ## Set up
 
+If you already installed a Klarefi plugin another way, disable that copy in
+`/plugin` first. Both are named `klarefi`, and Claude Code can keep using the
+other one.
+
 Claude Code asks for a Klarefi API key when you turn the plugin on. To set it
-later, run `/plugin configure klarefi`. Create a test key in Klarefi under
-**Settings → Developers → API keys** and choose the scopes for the tools you
-need. Claude Code keeps the key in its secure storage and the plugin sends it
-only to `www.klarefi.com`. The plugin does not read it from your environment or
-files.
+later, open `/plugin` and configure this copy. Create a test key in Klarefi
+under **Settings → Developers → API keys** and choose the scopes for the tools
+you need. Claude Code keeps the key in its secure storage and the plugin sends
+it only to `www.klarefi.com`. The plugin does not read it from your environment
+or files.
 
 Leave the key empty if you only use signed intake links. Customer tools then
 say that they need a key.
@@ -28,7 +32,9 @@ ways to connect.
 
 Each tool call goes to Klarefi with the details Claude puts in it. That can
 include a signed intake link or access token, an applicant's answers, document
-contents, review commands, and workflow or connector settings.
+contents, review commands, and workflow or connector settings. Klarefi's server
+stores uploaded documents in its file storage. When you import a connector from
+an OpenAPI URL, the server also fetches that URL.
 
 Some tools only read cases, workflows and intakes. Others change records. They
 can create intake sessions, save answers and drafts, upload documents, record
