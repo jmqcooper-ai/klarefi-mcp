@@ -48,5 +48,10 @@ create, update or delete connectors. Klarefi does not decide a case.
 - Open the cited workspace for this case.
 - Open this signed intake link and show the next step.
 
+## Support
+
+Write to support@klarefi.com. Do not post API keys, intake links or case details
+in public GitHub issues.
+
 Read the [privacy policy](https://www.klarefi.com/privacy) and
-[terms](https://www.klarefi.com/terms), or write to support@klarefi.com.
+[terms](https://www.klarefi.com/terms).
