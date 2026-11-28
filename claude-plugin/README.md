@@ -14,11 +14,12 @@ If you already installed a Klarefi plugin another way, disable that copy in
 other one.
 
 Claude Code asks for a Klarefi API key when you turn the plugin on. To set it
-later, open `/plugin` and configure this copy. Create a test key in Klarefi
-under **Settings → Developers → API keys** and choose the scopes for the tools
-you need. Claude Code keeps the key in its secure storage and the plugin sends
-it only to `www.klarefi.com`. The plugin does not read it from your environment
-or files.
+later, open `/plugin`, select this copy on the **Installed** tab and choose
+**Configure options**. Create a test key in Klarefi under
+**Settings → Developers → API keys** and choose the scopes for the tools you
+need. Claude Code keeps the key in its secure storage and the plugin sends it
+only to `www.klarefi.com`. The plugin does not read it from your environment or
+files.
 
 Leave the key empty if you only use signed intake links. Customer tools then
 say that they need a key.
