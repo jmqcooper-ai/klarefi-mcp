@@ -1,0 +1,23 @@
+{
+  "name": "klarefi",
+  "version": "0.4.0",
+  "description": "Klarefi is an AI intake agent for lending, insurance, legal and public-sector teams: it reads files, asks for missing items, cites every fact. A person decides.",
+  "author": {
+    "name": "Klarefi",
+    "email": "support@klarefi.com"
+  },
+  "homepage": "https://www.klarefi.com/docs/guides/agent-intake",
+  "repository": "https://github.com/jmqcooper-ai/klarefi-mcp",
+  "license": "ISC",
+  "icon": "./logo.svg",
+  "keywords": ["mcp", "intake", "compliance", "case-review"],
+  "privacyPolicyUrl": "https://www.klarefi.com/privacy",
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "Klarefi API key",
+      "description": "Create a test key in Klarefi Settings → Developers. Leave it empty if you only use signed intake links.",
+      "sensitive": true
+    }
+  }
+}
